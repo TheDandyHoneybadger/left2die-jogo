@@ -1,0 +1,17 @@
+{
+  "name": "Left 2 Die",
+  "short_name": "Left 2 Die",
+  "description": "Survival horror top-down. Santa Marta, depois da Noite de Cinzas.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/img/icone_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "assets/img/icone_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/img/icone_192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Left 2 Die">
+<style>html,body{background:#000;margin:0}</style>
+<title>Left 2 Die</title>
+</head>
+<body style="background:#000">
+<canvas id="game"></canvas>
+<script>
+window.L2D_VERSION = 'eb004abc';
+window.L2D_RELOAD = function () { var p = new URLSearchParams(location.search); p.set('_r', Date.now()); location.replace(location.pathname + '?' + p.toString()); };
+(function () { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'css/game.css?v=eb004abc'; document.head.appendChild(l); })();
+if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { }); });
+</script>
+<script src="jogo.eb004abc.js"></script>
+</body>
+</html>
