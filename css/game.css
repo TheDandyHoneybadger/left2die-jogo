@@ -233,3 +233,34 @@ body.txt-grande .d-text { font-size: 19px; } body.txt-grande .dialogue.radio .d-
 body.txt-enorme .d-text { font-size: 23px; } body.txt-enorme .dialogue.radio .d-text { font-size: 21px; } body.txt-enorme .d-choice { font-size: 19px; } body.txt-enorme .toast { font-size: 16px; }
 @media (max-width: 700px) { .opc-box { padding: 16px; } .opc-row:has(input[type=range]) { grid-template-columns: 1fr 1fr 40px; } .opc-keys { grid-template-columns: 1fr; } }
 @media (max-height: 480px) { .opc-box { max-height: 98vh; padding: 12px 18px; } .opc-box h2 { margin-bottom: 8px; } .opc-row { padding: 6px 2px; } .opc-body { min-height: 0; } }
+
+/* ===== menu principal estilo Left 4 Dead: cidade ao vivo atrás (iframe da vitrine), fumaça, menu em texto à esquerda ===== */
+#menu.l4d { place-items: stretch; overflow: hidden; }
+#menu.l4d .m-bg { background: #050403; }
+#menu.l4d .m-vit { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; pointer-events: none; opacity: 0; transition: opacity 2.4s ease; filter: saturate(.7) contrast(1.06) brightness(.8); transform: scale(1.03); }
+#menu.l4d .m-bg.vivo .m-vit { opacity: 1; }
+#menu.l4d .m-cv { image-rendering: auto; }
+#menu.l4d .m-bg::after { background:
+    linear-gradient(90deg, rgba(5,4,3,.94) 0%, rgba(5,4,3,.78) 28%, rgba(5,4,3,.25) 52%, rgba(5,4,3,0) 70%),
+    radial-gradient(ellipse at 65% 50%, rgba(0,0,0,0) 35%, rgba(0,0,0,.7) 100%),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,.16) 3px 4px); }
+#menu.l4d .m-box { position: absolute; left: 6vw; top: 0; bottom: 0; width: min(430px, 88vw); padding: 7vh 0 4vh; display: flex; flex-direction: column; text-align: left;
+  background: none; border: 0; box-shadow: none; backdrop-filter: none; overflow-y: auto; scrollbar-width: none; }
+#menu.l4d .m-box > * { flex-shrink: 0; }
+#menu.l4d .m-logo { width: min(360px, 80vw); margin: 0 0 2px -4px; }
+#menu.l4d .m-tag { text-align: left; margin: 4px 0 5vh; opacity: .85; }
+#menu.l4d .m-name { max-width: 320px; margin-bottom: 3vh; }
+#menu.l4d .m-name input { background: rgba(0,0,0,.35); border: 0; border-bottom: 1px solid rgba(232,224,204,.25); padding: 8px 2px; }
+#menu.l4d .m-btn { width: auto; margin: 2px 0 0 -14px; padding: 9px 16px 9px 14px; text-align: left; background: none; border: 0; border-left: 3px solid transparent; color: #cdc4b1;
+  font-size: 17px !important; letter-spacing: .2em !important; text-shadow: 0 2px 6px rgba(0,0,0,.9); filter: none; transition: color .12s, background .12s, border-color .12s, padding .15s; }
+#menu.l4d .m-btn.primary { color: #f1e9d6; font-size: 21px !important; }
+#menu.l4d .m-btn:hover, #menu.l4d .m-btn:focus-visible { color: #fff; outline: none; padding-left: 22px; letter-spacing: .2em !important;
+  background: linear-gradient(90deg, rgba(150,28,22,.6), rgba(150,28,22,.18) 70%, rgba(150,28,22,0)); border-left-color: var(--red); }
+#menu.l4d .m-btn.devonly { font-size: 12px !important; color: #9b927f; }
+#menu.l4d .m-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid rgba(232,224,204,.12); }
+#menu.l4d .m-keys { display: none; }
+#menu.l4d .m-conf { position: fixed; inset: 0; z-index: 5; background: rgba(4,4,3,.92); border: 0; place-content: center; text-align: center; }
+@media (max-width: 720px) {
+  #menu.l4d .m-box { left: 0; width: 100%; padding: 5vh 7vw 3vh; }
+  #menu.l4d .m-bg::after { background: linear-gradient(180deg, rgba(5,4,3,.82) 0%, rgba(5,4,3,.55) 45%, rgba(5,4,3,.2) 70%, rgba(5,4,3,.85) 100%), repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,.16) 3px 4px); }
+}
