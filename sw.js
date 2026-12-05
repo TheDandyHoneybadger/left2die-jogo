@@ -1,6 +1,6 @@
 // Left 2 Die — service worker: deixa instalar como app (tela cheia de verdade no celular) e jogar sem internet.
 // Rede primeiro (sempre pega a versão nova); sem rede, usa o que ficou guardado.
-const CACHE = 'l2d-931ab216';
+const CACHE = 'l2d-04d94e5d';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
