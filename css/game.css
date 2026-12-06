@@ -264,3 +264,11 @@ body.txt-enorme .d-text { font-size: 23px; } body.txt-enorme .dialogue.radio .d-
   #menu.l4d .m-box { left: 0; width: 100%; padding: 5vh 7vw 3vh; }
   #menu.l4d .m-bg::after { background: linear-gradient(180deg, rgba(5,4,3,.82) 0%, rgba(5,4,3,.55) 45%, rgba(5,4,3,.2) 70%, rgba(5,4,3,.85) 100%), repeating-linear-gradient(0deg, transparent 0 3px, rgba(0,0,0,.16) 3px 4px); }
 }
+
+/* fluido do isqueiro no HUD (4º quadradinho, só com o isqueiro na mão) */
+.needs.f4 { grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.needs.f4 article { grid-template-columns: 18px 1fr; padding: 3px 4px; }
+.needs.f4 b { font-size: 9px; }
+.needs article.hidden { display: none; }
+#needFuel.aceso::before { background: #e8902a; opacity: 1; box-shadow: 0 0 6px #e8902a; }
+#needFuel.aceso .ni { color: #f0a040; }
