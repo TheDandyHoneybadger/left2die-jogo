@@ -272,3 +272,15 @@ body.txt-enorme .d-text { font-size: 23px; } body.txt-enorme .dialogue.radio .d-
 .needs article.hidden { display: none; }
 #needFuel.aceso::before { background: #e8902a; opacity: 1; box-shadow: 0 0 6px #e8902a; }
 #needFuel.aceso .ni { color: #f0a040; }
+
+/* furtividade: medidor de barulho e se você está à vista (embaixo de Fome/Sede/Peso) */
+#furt { display: flex; gap: 8px; align-items: center; margin-top: 4px; font: 700 9px/1 "Helvetica Neue", Arial, sans-serif; letter-spacing: .12em; color: #cfc6b2; text-shadow: 0 1px 2px #000; }
+#furt small { opacity: .65; margin-right: 4px; }
+#furt .fz { display: flex; align-items: center; flex: 1; }
+#furt .fz i { flex: 1; height: 5px; background: rgba(255,255,255,.12); margin-right: 6px; position: relative; overflow: hidden; }
+#furt .fz u { position: absolute; left: 0; top: 0; bottom: 0; background: #8fb06a; transition: width .15s; }
+#furt.nz2 .fz u { background: #d8b24a; } #furt.nz3 .fz u { background: #d0463a; }
+#furt .fv b.esc { color: #8fb06a; } #furt .fv b.sombra { color: #c9c08a; } #furt .fv b.vista { color: #e0a050; } #furt .fv b.visto { color: #ff5a46; }
+#furt.agachado .fv small { color: #e8c06a; opacity: 1; }
+body.pre-on #furt { display: none; }
+.vitals:has(#furt) { height: 158px; }
